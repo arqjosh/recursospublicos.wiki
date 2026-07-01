@@ -1,0 +1,1 @@
+<img width="998" height="187" alt="Tech4grow-microsoft-partner-Black" src="https://github.com/user-attachments/assets/ed2526c1-003d-410b-8f5e-91e2bd09cc14" />
